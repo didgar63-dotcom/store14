@@ -1,0 +1,35 @@
+{
+  "name": "luxe-boutique-prisma-schema-fixed",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "npx prisma generate --schema=./prisma/schema.prisma && next build",
+    "start": "next start",
+    "lint": "next lint",
+    "postinstall": "npx prisma generate --schema=./prisma/schema.prisma"
+  },
+  "prisma": {
+    "schema": "./prisma/schema.prisma"
+  },
+  "dependencies": {
+    "next": "15.5.2",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "@prisma/client": "6.15.0",
+    "iron-session": "8.0.0"
+  },
+  "devDependencies": {
+    "prisma": "6.15.0",
+    "typescript": "5.6.3",
+    "@types/node": "22.8.6",
+    "@types/react": "19.0.2",
+    "@types/react-dom": "19.0.2",
+    "eslint": "9.13.0",
+    "@eslint/eslintrc": "3.1.0"
+  },
+  "engines": {
+    "node": ">=18.18 <23"
+  }
+}
